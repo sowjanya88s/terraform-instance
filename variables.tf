@@ -1,6 +1,4 @@
-variable "ami_id" {
-    default = data.aws_ami.example.id
-}
+
 variable "instance_type" {
     default = "t3.small"
 }
